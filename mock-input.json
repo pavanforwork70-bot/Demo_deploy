@@ -1,0 +1,170 @@
+[
+  {
+    "component": "storage",
+    "environment": "preview",
+    "requests": 6694,
+    "storage_gb": 10,
+    "unit_cost": 30
+  },
+  {
+    "component": "storage",
+    "environment": "local",
+    "requests": 953,
+    "storage_gb": 5,
+    "unit_cost": 21
+  },
+  {
+    "component": "storage",
+    "environment": "local",
+    "requests": 5577,
+    "storage_gb": 7,
+    "unit_cost": 21
+  },
+  {
+    "component": "storage",
+    "environment": "preview",
+    "requests": 7753,
+    "storage_gb": 8,
+    "unit_cost": 33
+  },
+  {
+    "component": "network",
+    "environment": "preview",
+    "requests": 6358,
+    "storage_gb": 9,
+    "unit_cost": 33
+  },
+  {
+    "component": "storage",
+    "environment": "preview",
+    "requests": 222,
+    "storage_gb": 9,
+    "unit_cost": 34
+  },
+  {
+    "component": "compute",
+    "environment": "local",
+    "requests": 4130,
+    "storage_gb": 3,
+    "unit_cost": 27
+  },
+  {
+    "component": "storage",
+    "environment": "preview",
+    "requests": 8305,
+    "storage_gb": 9,
+    "unit_cost": 30
+  },
+  {
+    "component": "network",
+    "environment": "preview",
+    "requests": 360,
+    "storage_gb": 9,
+    "unit_cost": 23
+  },
+  {
+    "component": "compute",
+    "environment": "preview",
+    "requests": 742,
+    "storage_gb": 6,
+    "unit_cost": 26
+  },
+  {
+    "component": "storage",
+    "environment": "preview",
+    "requests": 3295,
+    "storage_gb": 7,
+    "unit_cost": 20
+  },
+  {
+    "component": "network",
+    "environment": "preview",
+    "requests": 9077,
+    "storage_gb": 5,
+    "unit_cost": 25
+  },
+  {
+    "component": "storage",
+    "environment": "local",
+    "requests": 530,
+    "storage_gb": 6,
+    "unit_cost": 22
+  },
+  {
+    "component": "storage",
+    "environment": "local",
+    "requests": 9462,
+    "storage_gb": 2,
+    "unit_cost": 30
+  },
+  {
+    "component": "storage",
+    "environment": "preview",
+    "requests": 6061,
+    "storage_gb": 8,
+    "unit_cost": 33
+  },
+  {
+    "component": "network",
+    "environment": "preview",
+    "requests": 7115,
+    "storage_gb": 2,
+    "unit_cost": 21
+  },
+  {
+    "component": "compute",
+    "environment": "local",
+    "requests": 9897,
+    "storage_gb": 3,
+    "unit_cost": 26
+  },
+  {
+    "component": "network",
+    "environment": "local",
+    "requests": 2177,
+    "storage_gb": 9,
+    "unit_cost": 23
+  },
+  {
+    "component": "compute",
+    "environment": "local",
+    "requests": 591,
+    "storage_gb": 4,
+    "unit_cost": 29
+  },
+  {
+    "component": "compute",
+    "environment": "local",
+    "requests": 3148,
+    "storage_gb": 4,
+    "unit_cost": 20
+  },
+  {
+    "component": "network",
+    "environment": "preview",
+    "requests": 1195,
+    "storage_gb": 10,
+    "unit_cost": 29
+  },
+  {
+    "component": "compute",
+    "environment": "local",
+    "requests": 7282,
+    "storage_gb": 10,
+    "unit_cost": 21
+  },
+  {
+    "component": "network",
+    "environment": "preview",
+    "requests": 3417,
+    "storage_gb": 10,
+    "unit_cost": 28
+  },
+  {
+    "component": "compute",
+    "environment": "local",
+    "requests": 7416,
+    "storage_gb": 9,
+    "unit_cost": 28
+  }
+]

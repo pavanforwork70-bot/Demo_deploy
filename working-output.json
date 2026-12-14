@@ -1,0 +1,65 @@
+{
+  "deployment": {
+    "mode": "local_emulator",
+    "host": "127.0.0.1",
+    "port": 8000,
+    "public_secrets_present": false,
+    "baseline_source": "Reconstructed baseline from practice-data.csv"
+  },
+  "baseline": {
+    "total_records": 24,
+    "total_requests": 111757,
+    "total_storage_gb": 164,
+    "environments": {
+      "local": {
+        "record_count": 11,
+        "requests": 51163,
+        "storage_gb": 62,
+        "components": {
+          "storage": {
+            "count": 4,
+            "requests": 16522,
+            "storage_gb": 20
+          },
+          "compute": {
+            "count": 6,
+            "requests": 32464,
+            "storage_gb": 33
+          },
+          "network": {
+            "count": 1,
+            "requests": 2177,
+            "storage_gb": 9
+          }
+        }
+      },
+      "preview": {
+        "record_count": 13,
+        "requests": 60594,
+        "storage_gb": 102,
+        "components": {
+          "storage": {
+            "count": 6,
+            "requests": 32330,
+            "storage_gb": 51
+          },
+          "network": {
+            "count": 6,
+            "requests": 27522,
+            "storage_gb": 45
+          },
+          "compute": {
+            "count": 1,
+            "requests": 742,
+            "storage_gb": 6
+          }
+        }
+      }
+    }
+  },
+  "validation_summary": {
+    "T01": "PASS",
+    "T02": "PASS",
+    "T03": "PASS"
+  }
+}

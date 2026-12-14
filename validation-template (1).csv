@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Baseline loads cleanly with zero public secrets; sandbox demo serves HTTP 200.,"Loaded Task 1 baseline (working-output.json); No public secrets detected; 24 records ready (preview: 13, local: 11).",PASS,demo_server.py -> working-output.json & http://127.0.0.1:8000
+T02,Missing or empty input,Blank requests/unit_cost is rejected without silently defaulting to 0.,Rejected synthetic missing-input payload: Row 1: Missing or empty value for 'requests',PASS,"Synthetic missing-input test in demo_server.py (requests='', unit_cost='')"
+T03,Constraint violation,Payload containing hardcoded secret (api_key) or disallowed environment is blocked.,Blocked synthetic secret/constraint payload: Row 1: Security violation: forbidden secret key 'api_key' detected in config,PASS,Synthetic secret-leak test in demo_server.py (api_key + environment='prod')
